@@ -1,0 +1,41 @@
+[package]
+name = "hongkong-lcsd-skill"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Hong Kong LCSD beaches, pools, parks and leisure facilities as a CLI and an MCP server"
+license = "MIT"
+repository = "https://github.com/hongkong-ai-labs/hongkong-lcsd-skill"
+readme = "README.md"
+keywords = ["hong-kong", "lcsd", "beaches", "swimming-pools", "mcp"]
+categories = ["command-line-utilities"]
+
+[lib]
+name = "hklcsd"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hklcsd"
+path = "src/main.rs"
+
+[[bin]]
+name = "hklcsd-mcp"
+path = "src/bin/hklcsd-mcp.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+clap = { version = "4", features = ["derive"] }
+clap_complete = "4"
+clap_mangen = "0.2"
+reqwest = { version = "0.12", default-features = false, features = ["json", "gzip", "rustls-tls", "charset"] }
+scraper = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt-multi-thread", "time"] }
+
+[profile.release]
+strip = "symbols"
+lto = "thin"
+codegen-units = 1
+panic = "abort"
