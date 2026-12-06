@@ -35,7 +35,7 @@ Agents should call `scripts/ensure-binary.sh`, which prints one absolute path.
 
 | Command | Answers |
 |---|---|
-| `hklcsd facilities` | Beaches, pools, parks, barbecue sites, dog gardens, tennis courts, pitches, skateparks, playgrounds, fitness rooms, jogging tracks — 55 layers |
+| `hklcsd facilities` | Beaches, pools, parks, barbecue sites, dog gardens, tennis courts, pitches, skateparks, playgrounds, fitness rooms, jogging tracks — 53 layers |
 | `hklcsd venues` | Official opening hours, phone, fax, email for 629 venues |
 | `hklcsd pools` | **Live** occupancy: capacity, bathers, free places, utilisation |
 | `hklcsd pool-detail` | Pool depths and dimensions, winter sessions, weekly cleansing weekday |
