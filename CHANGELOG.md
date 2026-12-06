@@ -7,9 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-06
+
 ### Added
 
-- `hklcsd facilities` over 55 published facility layers: beaches, swimming pools,
+- `hklcsd facilities` over 53 published facility layers: beaches, swimming pools,
   barbecue sites, dog gardens, inclusive parks for pets, playgrounds, jogging tracks,
   outdoor fitness equipment, tennis courts, basketball, volleyball and netball courts,
   all soccer, rugby, hockey, cricket and baseball pitches, skateparks, sports climbing,
