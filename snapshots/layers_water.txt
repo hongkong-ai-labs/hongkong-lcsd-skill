@@ -1,0 +1,7 @@
+4 facility layers
+
+CODE               GROUP      TITLE                                  SHAPE
+beaches            water      Beaches                                geojson
+swimming-pools     water      Swimming Pools                         geojson
+wsc                water      Water Sports Centres                   geojson
+mbp                water      Model Boat Pools                       array

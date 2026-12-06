@@ -1,0 +1,48 @@
+45 pools (28 open) — live as of the fetch
+
+POOL                                         DISTRICT              CAP     IN    FREE  USE%
+Kennedy Town Swimming Pool                   Central and Western   364     43     321   12%
+Sun Yat Sen Memorial Park Swimming Pool      Central and Western  1041     46     995    4%
+Morrison Hill Swimming Pool                  Wan Chai              900     71     829    8%
+Victoria Park Swimming Pool                  Wan Chai                -      -       - closed
+Island East Swimming Pool                    Eastern               203     24     179   12%
+Chai Wan Swimming Pool                       Eastern                 -      -       - closed
+Siu Sai Wan Swimming Pool                    Eastern               582     47     535    8%
+Pao Yue Kong Swimming Pool                   Southern                -      -       - maintenance
+Lai Chi Kok Park Swimming Pool               Sham Shui Po         1533     33    1500    2%
+Lei Cheng Uk Swimming Pool                   Sham Shui Po            -      -       - maintenance
+Sham Shui Po Park Swimming Pool              Sham Shui Po          833     44     789    5%
+Tai Wan Shan Swimming Pool                   Kowloon City            -      -       - maintenance
+Ho Man Tin Swimming Pool                     Kowloon City          156     15     141   10%
+Kowloon Tsai Swimming Pool                   Kowloon City          833     42     791    5%
+Morse Park Swimming Pool                     Wong Tai Sin          700     72     628   10%
+Hammer Hill Road Swimming Pool               Wong Tai Sin          453     13     440    3%
+Jordan Valley Swimming Pool                  Kwun Tong               -      -       - maintenance
+Kwun Tong Swimming Pool                      Kwun Tong             500      0     500    0%
+Lam Tin Swimming Pool                        Kwun Tong             582     47     535    8%
+Kowloon Park Swimming Pool                   Yau Tsim Mong         549      0     549    0%
+Tai Kok Tsui Swimming Pool                   Yau Tsim Mong         250     22     228    9%
+Kwai Shing Swimming Pool                     Kwai Tsing              -      -       - maintenance
+North Kwai Chung Jockey Club Swimming Pool   Kwai Tsing              -      -       - maintenance
+Tsing Yi Swimming Pool                       Kwai Tsing              -      -       - maintenance
+Tsing Yi Southwest Swimming Pool             Kwai Tsing            125     31      94   25%
+Tsuen King Circuit Wu Chung Swimming Pool    Tsuen Wan               -      -       - maintenance
+Shing Mun Valley Swimming Pool               Tsuen Wan             404     37     367    9%
+Tuen Mun Swimming Pool                       Tuen Mun              541     57     484   11%
+The Jockey Club Yan Oi Tong Swimming Pool    Tuen Mun                -      -       - maintenance
+Tuen Mun North West Swimming Pool            Tuen Mun              282      0     282    0%
+Yuen Long Swimming Pool                      Yuen Long             700     78     622   11%
+Tin Shui Wai Swimming Pool                   Yuen Long               -      -       - maintenance
+Ping Shan Tin Shui Wai Swimming Pool         Yuen Long             250     44     206   18%
+Tin Sau Road Swimming Pool                   Yuen Long             426     55     371   13%
+Fanling Swimming Pool                        North                 800     23     777    3%
+Sheung Shui Swimming Pool                    North                   -      -       - maintenance
+Tai Po Swimming Pool                         Tai Po                  -      -       - maintenance
+Tung Cheong Street Swimming Pool             Tai Po                618    109     509   18%
+Sha Tin Jockey Club Swimming Pool            Sha Tin               830     25     805    3%
+Hin Tin Swimming Pool                        Sha Tin               450     57     393   13%
+Ma On Shan Swimming Pool                     Sha Tin                 -      -       - maintenance
+Tseung Kwan O Swimming Pool                  Sai Kung              416     34     382    8%
+Sai Kung Swimming Pool                       Sai Kung                -      -       - maintenance
+Mui Wo Swimming Pool                         Islands                 -      -       - maintenance
+Tung Chung Swimming Pool                     Islands               833     77     756    9%

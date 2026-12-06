@@ -1,0 +1,86 @@
+name: Endpoint drift
+
+# The pool-occupancy table and the SmartPLAY feeds are undocumented, so a silent
+# layout change is the realistic failure mode. This runs every command and compares
+# output shapes against committed snapshots, then keeps a single issue up to date.
+on:
+  schedule:
+    - cron: "0 22 * * *" # 06:00 HKT
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  drift:
+    name: check live endpoints
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache cargo
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+          restore-keys: ${{ runner.os }}-cargo-
+
+      - name: Build
+        run: cargo build --release --locked
+
+      - name: Compare against snapshots
+        id: drift
+        run: |
+          set +e
+          bash scripts/check-drift.sh >drift.log 2>&1
+          echo "status=$?" >>"$GITHUB_OUTPUT"
+          cat drift.log
+
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: drift-log
+          path: drift.log
+          retention-days: 14
+
+      # One issue, commented on rather than reopened, so a monthly LCSD reshuffle
+      # does not bury the tracker.
+      - name: File or update the drift issue
+        if: steps.drift.outputs.status != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          title="Endpoint drift detected"
+          number=$(gh issue list --repo "$REPO" --state open --label drift \
+            --json number,title --jq '.[] | select(.title == "'"$title"'") | .number' | head -n 1)
+          {
+            echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            echo '```'
+            cat drift.log
+            echo '```'
+            echo
+            echo "If the change is intended, re-record the snapshots with \`scripts/check-drift.sh --update\` and commit them."
+          } >body.md
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$REPO" --body-file body.md
+            echo "commented on issue #$number"
+          else
+            gh issue create --repo "$REPO" --title "$title" --label drift \
+              --body-file body.md
+          fi
+
+      - name: Fail when drifted
+        if: steps.drift.outputs.status != '0'
+        run: exit 1

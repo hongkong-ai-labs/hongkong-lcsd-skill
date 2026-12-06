@@ -1,0 +1,11 @@
+6 beaches graded Fri, 04 Dec 2026 14:03:01:
+
+BEACH                                  GRADE      REPORT CODE
+Casam Beach                            Good       CAS
+Clear Water Bay Second Beach           Good       CW2
+Deep Water Bay Beach                   Good       DW
+Golden Beach                           Good       GB
+Lido Beach                             Fair       LIDO
+Silverstrand Beach                     Fair       SS
+
+EPD publishes only beaches graded Fair or above plus advisories, so absence from this list is not a closure notice.
